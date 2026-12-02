@@ -2,6 +2,8 @@
 
 A one-page dashboard that shows your links or projects as cards, grouped into categories. You can use it as a browser start page, a home for your bookmarks, or an overview of your GitHub projects.
 
+**▶ [Watch the walkthrough video](https://martinsolent.github.io/primer_links_dash_board/walkthrough/)** (under two minutes, with narration)
+
 It's plain HTML with no build step and nothing to install. Your content sits in one file, `data.js`, and you can update it by hand or ask Claude to do it for you. The free version of Claude is enough.
 
 **What you get**
@@ -21,6 +23,7 @@ It's plain HTML with no build step and nothing to install. Your content sits in 
 | `data.js` | Your title, categories and cards | **Yes, this is the one** |
 | `CLAUDE.md` | Instructions for Claude, so it updates `data.js` the right way | No |
 | `examples/projects/data.js` | A sample projects overview | Copy it if you want a projects page |
+| `walkthrough/` | The walkthrough video and the page that plays it | No. Delete the folder if you don't want it in your copy |
 | `LICENSE` | MIT licence | No |
 
 ## Get your own copy

@@ -25,34 +25,52 @@ It's plain HTML with no build step and nothing to install. Your content sits in 
 
 ## Get your own copy
 
-**On GitHub (recommended)**
+There are three steps: make your own repo from the template, switch on GitHub Pages, then fetch (clone) the repo to your computer so you can work on it.
 
-1. Click **Use this template** at the top of this repo, then **Create a new repository**. Give it a name, e.g. `my-links`.
-2. In your new repo, go to **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, pick `main` and `/ (root)`, then **Save**.
-3. Wait a minute or two. Your dashboard will be at `https://your-username.github.io/my-links/`.
+**1. Make your own repo**
 
-**On your own computer**
+Click **Use this template** at the top of this repo, then **Create a new repository**. Give it a name, e.g. `my-links`. This copies everything into a fresh repo on your own GitHub account.
 
-1. Click **Code → Download ZIP** and unzip it.
-2. Keep `index.html` and `data.js` in the same folder.
-3. Double-click `index.html` to open it in your browser.
+**2. Switch on GitHub Pages**
 
-To use it as your browser's start page, set the home page to your GitHub Pages address, or to the local file (e.g. `file:///C:/Users/you/my-links/index.html`).
+In your new repo, go to **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, pick `main` and `/ (root)`, then **Save**. Wait a minute or two, and your dashboard will be at `https://your-username.github.io/my-links/`.
+
+**3. Fetch the repo to your computer**
+
+You'll update the dashboard from a copy on your computer, so clone your new repo (not this template).
+
+- **With GitHub Desktop (easiest):** on your repo's page, click **Code → Open with GitHub Desktop**, choose where to keep the folder (e.g. `Documents/GitHub/my-links`), and click **Clone**.
+- **With the command line:**
+  ```
+  git clone https://github.com/your-username/my-links.git
+  ```
+
+You now have a folder on your computer with `index.html`, `data.js`, `CLAUDE.md` and the rest in it. This is your **local repo**. Double-click `index.html` to see the dashboard in your browser, with no internet needed.
+
+**No GitHub account?** Click **Code → Download ZIP** on this page and unzip it instead. Keep `index.html` and `data.js` in the same folder. You can do everything below except publish it online.
+
+To use the dashboard as your browser's start page, set your home page to its GitHub Pages address, or to the local file (e.g. `file:///C:/Users/you/Documents/GitHub/my-links/index.html`).
 
 ## Update it with Claude (free version)
 
-You don't need to know any code. Claude edits `data.js` and you paste the result back.
+You don't need to know any code. Claude edits `data.js`, you save the result in your local repo, then push it to GitHub.
 
-1. Download `data.js` and `CLAUDE.md` from your repo. On GitHub, open each file and use the **Download raw file** button.
-2. Go to [claude.ai](https://claude.ai), start a new chat and attach both files.
-3. Type what you want, e.g. one of the prompts below.
-4. Claude gives you a new `data.js`. Copy all of it.
-5. On GitHub, open `data.js`, click the pencil icon (**Edit this file**), select everything (Ctrl+A or Cmd+A), paste, and click **Commit changes**.
-6. Give GitHub Pages a minute, then refresh your dashboard.
+1. **Get up to date.** If you've changed anything on GitHub itself, fetch it first: in GitHub Desktop click **Fetch origin**, then **Pull origin**, or run `git pull` in your repo folder.
+2. **Attach the files.** Go to [claude.ai](https://claude.ai) and start a new chat. Click the attach button and pick `data.js` and `CLAUDE.md` from your local repo folder (e.g. `Documents/GitHub/my-links`). If you want to change how the page looks or works, not just what's on it, attach `index.html` too.
+3. **Say what you want.** Use one of the prompts below, or your own words.
+4. **Save the new file.** Claude gives you a new `data.js`. Copy all of it, open `data.js` from your repo folder in a text editor (Notepad, TextEdit in plain-text mode, or VS Code), select everything, paste over it and save.
+5. **Check it.** Double-click `index.html` in your repo folder, or refresh it if it's already open. If something's wrong, a yellow box at the top tells you what.
+6. **Commit and push.** In GitHub Desktop, type a short summary (e.g. "Add Spotify and BBC Sport"), click **Commit to main**, then **Push origin**. On the command line:
+   ```
+   git add data.js
+   git commit -m "Add Spotify and BBC Sport"
+   git push
+   ```
+7. **See it live.** Give GitHub Pages a minute, then refresh your dashboard's web address.
 
-If you're working on your computer instead, paste the new text over your local `data.js` and save it.
+**Quick change without your computer:** for a small fix, you can also edit `data.js` straight on GitHub. Open the file, click the pencil icon (**Edit this file**), make the change or paste Claude's version over everything, and click **Commit changes**. Do a **Pull** in GitHub Desktop afterwards so your local copy doesn't fall behind.
 
-**Tip:** If your Claude plan includes Projects, make a project for your dashboard and add `CLAUDE.md` and `data.js` to its files. Then you only have to say what you want in each new chat. Remember to update the copy of `data.js` in the project after each change.
+**Tip:** If your Claude plan includes Projects, make a project for your dashboard and add `CLAUDE.md` and `data.js` from your local repo to its files. Then you only have to say what you want in each new chat. Swap in your latest `data.js` after each change, so Claude isn't working from an old copy.
 
 ### Prompts you can copy
 
@@ -104,7 +122,7 @@ me the corrected file.
 
 ## Update it by hand
 
-Open `data.js` in any text editor, or edit it straight on GitHub with the pencil icon. A card looks like this:
+Open `data.js` from your local repo folder in any text editor. A card looks like this:
 
 ```js
 { title: "Met Office", category: "everyday", tag: "Web app", picture: "cloud",
@@ -119,7 +137,7 @@ Copy an existing card, paste it where you want the new one, and change the text.
 - `category` must match one of the category `id`s at the top of the file.
 - In Windows paths, double the backslashes: `"C:\\Users\\you\\Documents"`.
 
-If you get something wrong, the page will either show a yellow box listing the problems or say it couldn't read `data.js`. Undo your last change, or ask Claude to fix it.
+Save the file and refresh `index.html` to check it. If you get something wrong, the page will either show a yellow box listing the problems or say it couldn't read `data.js`. Undo your last change, or ask Claude to fix it. When it looks right, commit and push it (step 6 above).
 
 ## Settings and fields
 

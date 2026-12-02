@@ -60,3 +60,4 @@ Picture names: `apps`, `board`, `book`, `browser`, `building`, `calculator`, `ca
 - By default, give back the **whole updated data.js** in one code block, so the person can select all, copy and paste it over the old file.
 - If the person asks for "just the new entries", give only the new card objects, and say which category list they go in.
 - After the code, list in a few lines what you added or changed, plus anything you weren't sure about (for example a link you couldn't confirm or a guessed description).
+- The person usually works from a local clone of their repo. End with a short reminder: save the new text over `data.js` in their repo folder, open `index.html` to check it, then commit and push (for example with GitHub Desktop: **Commit to main**, then **Push origin**).

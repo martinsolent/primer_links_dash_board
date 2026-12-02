@@ -1,6 +1,6 @@
 # Card dashboard
 
-A one-page dashboard that shows your links or projects as cards, grouped into categories. You can use it as a browser start page, a set of course links, or an overview of your GitHub projects.
+A one-page dashboard that shows your links or projects as cards, grouped into categories. You can use it as a browser start page, a home for your bookmarks, or an overview of your GitHub projects.
 
 It's plain HTML with no build step and nothing to install. Your content sits in one file, `data.js`, and you can update it by hand or ask Claude to do it for you. The free version of Claude is enough.
 
@@ -60,8 +60,8 @@ Adding links:
 
 ```
 Follow CLAUDE.md. Add these links to my dashboard:
-- Moodle, https://moodle.example.ac.uk, the university's learning site
-- Timetable, https://timetable.example.ac.uk
+- Spotify, https://open.spotify.com, music
+- BBC Sport, https://www.bbc.co.uk/sport
 Give me the whole updated data.js.
 ```
 

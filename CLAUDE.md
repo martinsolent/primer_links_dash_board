@@ -36,7 +36,7 @@ Card fields:
 | `picture` | Optional | A picture name from the list below. Falls back to the category's picture |
 | `site` | Optional | Second link, shown as a "Site" button (e.g. a live demo) |
 | `siteButton` | Optional | Text for that button instead of "Site" |
-| `label` | Optional | Grey pill after the title, e.g. "Archived", "Earlier run" |
+| `label` | Optional | Grey pill after the title, e.g. "Archived", "New" |
 | `meta` | Optional | Grey line under the title. Defaults to the link's web address |
 | `button` | Optional | Text for the main button instead of "Open" |
 | `copy` | Optional | `true` makes the main button copy `url` instead of opening it. Use it for local file paths (`C:\...`), which browsers won't open from a web page |

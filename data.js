@@ -24,7 +24,7 @@
 const DASHBOARD = {
   title: "My links",
   intro: "Everyday links in one place. Search, filter by category, or switch to banner view.",
-  footer: "Built from the card-dashboard template.",
+  footer: "Built from the primer_links_dash_board template.",
   picture: "apps",          // drawing next to the page title
   view: "icon",             // "icon" or "banner": how cards look the first time
   showFirst: 8,             // a category longer than this gets a "View all" button

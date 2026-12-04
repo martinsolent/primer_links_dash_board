@@ -62,8 +62,8 @@ const DASHBOARD = {
 
     { title: "UMLboard", category: "tools", picture: "sheet", tag: "MIT",
       description: "A free browser tool for drawing UML diagrams.",
-      url: "https://github.com/martinsolent/uml_broard",
-      site: "https://martinsolent.github.io/uml_broard/" },
+      url: "https://github.com/martinsolent/uml_board",
+      site: "https://martinsolent.github.io/uml_board/" },
 
     { title: "Start page", category: "tools", picture: "apps", tag: "MIT",
       description: "A browser start page of website shortcuts, each with an icon and label, grouped into sections.",

@@ -40,8 +40,7 @@ const DASHBOARD = {
   categories: [
     { id: "everyday", name: "Everyday",          colour: "blue",   picture: "browser" },
     { id: "learning", name: "Learning and docs", colour: "purple", picture: "book" },
-    { id: "making",   name: "Making things",     colour: "green",  picture: "code" },
-    { id: "local",    name: "On this computer",  colour: "grey",   picture: "folder" }
+    { id: "making",   name: "Making things",     colour: "green",  picture: "code" }
   ],
 
   items: [
@@ -92,12 +91,6 @@ const DASHBOARD = {
 
     { title: "OpenStreetMap", category: "making", tag: "Web app", picture: "map",
       description: "Free, editable map of the world.",
-      url: "https://www.openstreetmap.org/" },
-
-    { title: "Documents folder", category: "local", tag: "Local path", picture: "folder",
-      label: "Example",
-      description: "Browsers won't open local folders from a web page, so this button copies the path instead.",
-      url: "C:\\Users\\yourname\\Documents",
-      copy: true, button: "Copy path" }
+      url: "https://www.openstreetmap.org/" }
   ]
 };

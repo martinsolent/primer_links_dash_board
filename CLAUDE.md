@@ -30,16 +30,15 @@ Card fields:
 | --- | --- | --- |
 | `title` | Yes | Unique across the file |
 | `category` | Yes | Must match a category `id` exactly |
-| `url` | Yes | Main link (the Open button) |
+| `url` | Yes | Main link (the Open button). Must be a web address starting with `https://` (or `http://`) |
 | `description` | Recommended | One short, plain sentence |
 | `tag` | Optional | Short label with a coloured dot (type, licence, status) |
 | `picture` | Optional | A picture name from the list below. Falls back to the category's picture |
-| `site` | Optional | Second link, shown as a "Site" button (e.g. a live demo) |
+| `site` | Optional | Second web link, shown as a "Site" button (e.g. a live demo) |
 | `siteButton` | Optional | Text for that button instead of "Site" |
 | `label` | Optional | Grey pill after the title, e.g. "Archived", "New" |
 | `meta` | Optional | Grey line under the title. Defaults to the link's web address |
 | `button` | Optional | Text for the main button instead of "Open" |
-| `copy` | Optional | `true` makes the main button copy `url` instead of opening it. Use it for local file paths (`C:\...`), which browsers won't open from a web page |
 
 Colour names: `blue`, `purple`, `green`, `orange`, `yellow`, `grey`, `red`, `pink`, `teal`.
 
@@ -48,9 +47,10 @@ Picture names: `apps`, `board`, `book`, `browser`, `building`, `calculator`, `ca
 ## Rules
 
 1. **Never invent links.** Use only URLs the person gave you, or that are already in the file. If a card needs a link you don't have, leave the card out and ask for it.
-2. **Keep it valid JavaScript.** Text in double quotes, a comma after every card and category, and backslashes in Windows paths doubled (`"C:\\Users\\..."`).
-3. **Keep what's there.** Don't remove, reorder or reword existing cards unless asked.
-4. **Pick sensible values.** Choose the best-fitting category, tag and picture for new cards. If no category fits, suggest a new one and say so.
+2. **Web links only.** Every `url` and `site` must start with `https://` (or `http://`). Never add file paths, `file://` links or anything else on someone's computer. If asked to, explain that the dashboard only links to things on the internet.
+3. **Keep it valid JavaScript.** Text in double quotes and a comma after every card and category.
+4. **Keep what's there.** Don't remove, reorder or reword existing cards unless asked.
+5. **Pick sensible values.** Choose the best-fitting category, tag and picture for new cards. If no category fits, suggest a new one and say so.
 5. **Write descriptions plainly.** One short factual sentence, no hype, no emoji.
 6. **Escape awkward characters.** A double quote inside text becomes `\"`. In URLs, use `&` as normal (not `&amp;`).
 7. **Spot problems.** Point out duplicate cards, links that look broken (typos, stray characters), and cards in a category that doesn't exist.

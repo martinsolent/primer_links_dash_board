@@ -137,7 +137,7 @@ Copy an existing card, paste it where you want the new one, and change the text.
 - Text goes inside `"double quotes"`.
 - Every card ends with `},` (the comma matters).
 - `category` must match one of the category `id`s at the top of the file.
-- In Windows paths, double the backslashes: `"C:\\Users\\you\\Documents"`.
+- Links must be web addresses starting with `https://` (or `http://`). File paths on your computer won't work, and the page flags them.
 
 Save the file and refresh `index.html` to check it. If you get something wrong, the page will either show a yellow box listing the problems or say it couldn't read `data.js`. Undo your last change, or ask Claude to fix it. When it looks right, commit and push it (step 6 above).
 
@@ -164,7 +164,7 @@ Each card can have:
 | --- | --- | --- |
 | `title` | Yes | Card name |
 | `category` | Yes | Which category it goes in |
-| `url` | Yes | Where the **Open** button goes |
+| `url` | Yes | Where the **Open** button goes. Must start with `https://` (or `http://`) |
 | `description` | Recommended | One short sentence |
 | `tag` | No | Small label with a coloured dot |
 | `picture` | No | The card's line drawing |
@@ -172,7 +172,6 @@ Each card can have:
 | `label` | No | A grey pill next to the title, e.g. "Archived" |
 | `meta` | No | The grey line under the title (normally the web address) |
 | `button` | No | Change the **Open** button's text |
-| `copy` | No | `true` turns the button into **Copy**, for file paths browsers won't open |
 
 **Colours:** blue, purple, green, orange, yellow, grey, red, pink, teal.
 
@@ -184,7 +183,7 @@ Switch to banner view to see them all on your cards.
 
 **Can I put private links in it?** A GitHub Pages site on a free account is public, and so is a public repo. Anyone with the address can see your links, though they still need their own login to open anything behind a sign-in. If that bothers you, keep your copy on your computer instead of GitHub Pages.
 
-**Why does my local folder link copy instead of open?** Browsers block web pages from opening files on your computer, so those cards use `copy: true`. Paste the path into File Explorer or Finder.
+**Can I link to files or folders on my computer?** No. The dashboard only links to things on the internet, so nobody using it is pointed at anything on their own machine. A card with a file path gets no Open button and shows up in the yellow problems box.
 
 **Can I have more than one dashboard?** Yes. Make a new repo from the template for each one, and give each a different `storageKey`.
 

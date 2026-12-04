@@ -22,7 +22,6 @@ It's plain HTML with no build step and nothing to install. Your content sits in 
 | `index.html` | The page itself | No |
 | `data.js` | Your title, categories and cards | **Yes, this is the one** |
 | `CLAUDE.md` | Instructions for Claude, so it updates `data.js` the right way | No |
-| `examples/projects/data.js` | A sample projects overview | Copy it if you want a projects page |
 | `walkthrough/` | The walkthrough video and the page that plays it | No. Delete the folder if you don't want it in your copy |
 | `LICENSE` | MIT licence | No |
 
